@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.env*
+.streamlit/secrets.toml
+Base.csv
+artifacts/
+catboost_info/
+*.zip
+.DS_Store
