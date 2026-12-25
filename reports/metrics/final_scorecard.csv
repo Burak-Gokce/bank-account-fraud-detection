@@ -1,0 +1,24 @@
+﻿Category,Metric,Validation Result
+Model,Selected Model,Rank Averaging
+Technical,ROC-AUC,0.894766
+Technical,Average Precision,0.185001
+Technical,PR-AUC,0.184448
+Technical,Maximum F1,0.263877
+Technical,Maximum F2,0.330367
+Technical,KS Statistic,63.47%
+Operational,Review Capacity,15%
+Operational,Precision,6.88%
+Operational,Recall,77.03%
+Operational,F1-Score,0.1264
+Operational,F2-Score,0.2536
+Operational,Lift,5.14x
+Operational,Detected Fraud,"1,117"
+Operational,Missed Fraud,333
+Operational,False Alarms,"15,108"
+Financial,Expected Total Cost,"6,769,050 TL"
+Financial,Expected Net Savings,"7,730,950 TL"
+Financial,Expected Cost Reduction,53.32%
+Robustness,Winning Scenarios,100 / 180
+Robustness,Win Rate,55.56%
+Robustness,Average Regret,"20,568 TL"
+Robustness,Average Relative Regret,0.348%

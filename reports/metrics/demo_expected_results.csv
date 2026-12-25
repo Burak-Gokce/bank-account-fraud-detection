@@ -1,0 +1,6 @@
+Demo,Risk_Score,Actual_Fraud,Reviewed
+low_risk,0.099998767349555,0,0
+medium_risk,0.549996302048665,0,0
+high_risk,0.9900001232650446,1,1
+false_positive,0.9500006163252225,0,1
+false_negative,0.3989411532677563,1,0
